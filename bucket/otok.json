@@ -1,5 +1,5 @@
 {
-    "version": "0.8.3",
+    "version": "0.8.4",
     "description": "A dependency manager that builds native libraries from source",
     "homepage": "https://github.com/otok-dev/otok",
     "license": "GPL-3.0-only WITH AdditionRef-otok-output-exception",
@@ -9,8 +9,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/otok-dev/otok/releases/download/v0.8.3/otok-0.8.3-windows-x64.zip",
-            "hash": "131888374cbe4cff362651508b9f660b5c0d9c061e0215c8397ea54bc7efda37"
+            "url": "https://github.com/otok-dev/otok/releases/download/v0.8.4/otok-0.8.4-windows-x64.zip",
+            "hash": "8c96ace2c27be81fcd1310b7ec0717ee54a7b07e8a48f4fc5d22ee99a6077c53"
         }
     },
     "bin": "otok.exe",
